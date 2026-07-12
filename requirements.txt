@@ -1,0 +1,3 @@
+pyTelegramBotAPI4.12.0
+Flask3.0.3
+gunicorn==22.0.0
